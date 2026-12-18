@@ -1,6 +1,6 @@
 Sistema Bancário
 
-Projeto acadêmico desenvolvido em Java, em dupla, para prática de Programação Orientada a Objetos (POO).
+Projeto acadêmico desenvolvido em Java, para prática de Programação Orientada a Objetos (POO).
 
 Objetivo
 

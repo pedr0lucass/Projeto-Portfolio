@@ -12,11 +12,7 @@ Olá! Sou estudante de **Sistemas de Informação** e este repositório reúne a
 - GitHub
 - Microsoft Excel
 - Microsoft Word
-
-## Projetos
-
-### Java
-- **Sistema Bancário** — projeto acadêmico desenvolvido em Java, com aplicação de Programação Orientada a Objetos e tratamento de exceções.
+- etc
 
 ## Objetivo
 
